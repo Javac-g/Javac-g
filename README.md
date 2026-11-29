@@ -610,11 +610,13 @@ Let's build something great.
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=T.S.%20Eliot&quote=We%20must%20not%20cease%20from%20exploration.%20And%20the%20end%20of%20all%20our%20exploring%20will%20be%20to%20arrive%20where%20we%20began%20and%20to%20know%20the%20place%20for%20the%20first%20time.&theme=ocean_dark">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Winston%20Churchill&quote=A%20pessimist%20sees%20the%20difficulty%20in%20every%20opportunity%3B%20an%20optimist%20sees%20the%20opportunity%20in%20every%20difficulty.&theme=ocean_dark">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
