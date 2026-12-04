@@ -614,11 +614,13 @@ Let's build something great.
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Walt%20Disney&quote=When%20you%20believe%20in%20a%20thing%2C%20believe%20in%20it%20all%20the%20way%2C%20implicitly%20and%20unquestionable.&theme=ocean_dark">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Voltaire&quote=Common%20sense%20is%20not%20so%20common.%20&theme=ocean_dark">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
