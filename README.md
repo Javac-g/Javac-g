@@ -624,11 +624,13 @@ Let's build something great.
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Nicolas%20Chamfort&quote=Intelligent%20people%20make%20many%20mistakes%20because%20they%20cannot%20believe%20the%20world%20is%20really%20as%20foolish%20as%20it%20is.&theme=ocean_dark">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Rumi&quote=If%20I%20love%20myself%20I%20love%20you.%20If%20I%20love%20you%20I%20love%20myself.&theme=ocean_dark">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
