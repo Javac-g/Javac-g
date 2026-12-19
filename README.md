@@ -629,11 +629,13 @@ Let's build something great.
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Gilbert%20Chesterton&quote=To%20forgive%20means%20pardoning%20the%20unpardonable.&theme=ocean_dark">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Yanni&quote=I%20want%20the%20fishing%20rod%2C%20not%20the%20fish.&theme=ocean_dark">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
