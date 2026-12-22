@@ -632,11 +632,13 @@ Let's build something great.
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Lao%20Tzu&quote=Great%20acts%20are%20made%20up%20of%20small%20deeds.&theme=ocean_dark">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Simon%20Sinek&quote=The%20only%20way%20to%20'find%20out%20if%20it%20will%20work%20out'%20is%20to%20do%20it.&theme=ocean_dark">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
