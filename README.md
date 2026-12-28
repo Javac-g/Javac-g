@@ -638,11 +638,13 @@ Let's build something great.
 
 
 
+
 <!--STARTS_HERE_QUOTE_CARD-->
 <p align="center">
-    <img src="https://readme-daily-quotes.vercel.app/api?author=Kamal%20Ravikant&quote=If%20there's%20a%20definition%20of%20freedom%2C%20I%20think%20it's%20this%3A%20living%20life%20on%20your%20terms.&theme=ocean_dark">
+    <img src="https://readme-daily-quotes.vercel.app/api?author=Dogen&quote=Do%20not%20follow%20the%20ideas%20of%20others%2C%20but%20learn%20to%20listen%20to%20the%20voice%20within%20yourself.&theme=ocean_dark">
 </p>
 <!--ENDS_HERE_QUOTE_CARD-->
+
 
 
 
